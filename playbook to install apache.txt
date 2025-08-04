@@ -16,8 +16,9 @@
 
     - name: Copy index.html to managed nodes
       copy:
-        src: /home/magicfox/index.html
+        src: (source file location)/index.html
         dest: /var/www/html/index.html
         owner: www-data
         group: www-data
+
         mode: '0644'
